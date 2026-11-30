@@ -873,7 +873,7 @@ eme_culture_divergence_notification.26 = {  # Irminonic becomes Langobard
 		set_culture = culture:langobard
 		hidden_effect = {
 			every_in_list = {
-				list = ingaevonic_counties_to_make_langobardic
+				list = irminonic_counties_to_make_langobardic
 				limit = {
 					holder.top_liege = root.top_liege
 				}
@@ -887,7 +887,7 @@ eme_culture_divergence_notification.26 = {  # Irminonic becomes Langobard
 		name = eme_culture_divergence_notification.26.b
 		hidden_effect = {
 			every_in_list = {
-				list = ingaevonic_counties_to_make_langobardic
+				list = irminonic_counties_to_make_langobardic
 				limit = {
 					holder.top_liege = root.top_liege
 				}

@@ -1,0 +1,77 @@
+﻿
+count_venetic_tupi = {
+	type = character
+	special = holder
+	tier = county
+	priority = 30
+	name_lists = { name_list_tupi }
+	governments = { feudal_government republic_government }
+}
+
+count_female_tupi = {
+	type = character
+	gender = female	
+	special = holder
+	tier = county
+	priority = 30
+	name_lists = { name_list_tupi  }
+	governments = { feudal_government republic_government }
+}
+
+duke_tupi = {
+	type = character
+	special = holder
+	tier = duchy
+	priority = 30
+	name_lists = { name_list_tupi }
+	governments = { feudal_government republic_government }
+}
+
+duke_female_tupi = {
+	type = character
+	gender = female	
+	special = holder
+	tier = duchy
+	priority = 30
+	name_lists = { name_list_tupi  }
+	governments = { feudal_government republic_government }
+}
+
+king_tupi = {
+	type = character
+	gender = male	
+	special = holder
+	tier = kingdom
+	priority = 67
+	name_lists = { name_list_tupi  }
+	governments = { feudal_government republic_government }
+}
+
+king_female_tupi = {
+	type = character
+	gender = female
+	special = holder
+	tier = kingdom
+	priority = 67
+	name_lists = { name_list_tupi  }
+	governments = { feudal_government republic_government }
+}
+emperor_tupi = {
+	type = character
+	gender = male	
+	special = holder
+	tier = empire
+	priority = 67
+	name_lists = { name_list_tupi  }
+	governments = { feudal_government republic_government }
+}
+
+emperor_female_tupi = {
+	type = character
+	gender = female
+	special = holder
+	tier = empire
+	priority = 67
+	name_lists = { name_list_tupi  }
+	governments = { feudal_government republic_government }
+}

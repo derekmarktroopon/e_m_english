@@ -2,6 +2,6 @@
 	icon = martial_positive
 	monthly_lifestyle_xp_gain_mult = 0.1
 	sea_travel_danger = low_sea_danger_reduction
-	development_growth_factor = 0.2
+	prosperity_growth_factor = 0.2
 }
 

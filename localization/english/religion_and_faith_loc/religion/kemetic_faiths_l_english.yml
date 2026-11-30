@@ -73,8 +73,8 @@ holy_order_servants_of_ra:0 "Servants of Ra"
 holy_order_defenders_of_the_neteru:0 "Defenders of the Neteru"
 holy_order_maat_warriors:0 "Ma'at Warriors"
 
-kushitism_religion:0 "Nilotic"
-kushitism_religion_adj:0 "Nilotic"
+#kushitism_religion:0 "Nilotic" - Now causes reccurent errors in the log; disabled until a workaround is found 
+#kushitism_religion_adj:0 "Nilotic"
 
 atenism:0 "Atenism"
 atenism_adj:0 "Atenist"

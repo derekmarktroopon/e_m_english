@@ -1,7 +1,7 @@
 ﻿
 
-tupian_pagan = {
-	main_rite = tupian_pagan
+tupi_pagan = {
+	main_rite = tupi_pagan
 	faith_details = {
 		religion = brazilian_religion
 		color = { 52 235 134 }

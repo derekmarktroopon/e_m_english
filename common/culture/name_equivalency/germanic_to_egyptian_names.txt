@@ -832,7 +832,7 @@ baldhelm_male = { Baldhelm }
 baldhere_male = { Baldhere }
 baldhild_female = { Balthahildi Balthild Baldahild }
 baldwin_male = { 
-	Baldewin Baldoen Baldovino Balduin Baldwin BaudoI_n Baudouin Boudewijn Paltuin # Vanilla
+	Baldewin Baldoen Baldovino Balduin Baldwin BaudoI_n Baudouin Boudewijn # Vanilla
 	Baldwini Balthawiniz Balthawinir Balthawini Baldawin Balithavini Balidhavini Balitavini Palitawini Palitavini jp_Ba_doinyu jp2_Baruduinu 
 }
 bassa_male = { Bassa }
@@ -1690,11 +1690,11 @@ frederick_male = {
 }
 frode_male = { Frode FroT_i FrO_T_i Frodo Fredo Prodo Podo Pirodo Piroto }
 gerald_male = { 
-	Garalt Garibald Garibaldo Garipald Gehrke Gerald Geraldo Gerallt Geralt Gerard GE_rard Gerardo Geraud GE_raud Gerbald Gerhard Gerold Gherardo Ghert Gierolt Girard Girardu Girart Guerau Guiral Guiraud Guitart Xerardo Xerardu # Vanilla
+	Garalt Garibald Garibaldo Garipald Gerald Geraldo Gerallt Geralt Geraud GE_raud Gerbald Gerold Gierolt Guerau Guiral Guiraud # Vanilla - Gehrke Gerard GE_rard Gerhard Gerardo Gherardo Ghert Girard Girardu Girart Guitart Xerardo Xerardu moved
 	Gaizawalda Gejavalla Gecavalla Kaicawalita Kaicavalita 
 }
 garberht_male = { Gerbert Gairaberht }
-gerhard_male = { Gerard GE_rard Gerardo Geraud GE_raud Gerhard Girard Girardu Girart Guiraud Guitart Xerardu Gaizaharduz Gairahard Gejahardu Gejahaddu Gecahartu Kaicakartu }
+gerhard_male = { Gehrke Gerard GE_rard Gerhard Gerardo Gherardo Ghert Girard Girardu Girart Guitart Xerardo Xerardu Gaizaharduz Gairahard Gejahardu Gejahaddu Gecahartu Kaicakartu }
 gertrude_female = { Gertrude Geretrudis Gertrud Gertruda Gheertrude Gjertrud Gaizathruthiz Gejatruthi Gejattudhi Gecatiruti Kaicatiruti }
 Gerric_male = { Gaizariks Gejarika Gejariga Gecarika Kaicaritca }
 gerwulf_male = { Gaizawulfaz Gejavulva Gejavulla Gecavuluva Kaicawulpa Kaicavulpa }
@@ -1722,11 +1722,10 @@ roger_male = {
 	Hrothigaizaz Hrothigair Hrothigairar Hrodigair Rugir Rothigeja Rodhigeja Rotigeca Kirotikaica gls_Rogja 
 }
 roderick_male = { Errodrigo Ludriqh Rhodri Rhydderch Roderic Rodericho Roderick Roderissus Rodric Rodrigo Rodrigu Roi Rory RuaidrI_ Ruairi Ruatirch Rudri Rui Hrothreiks Hrothireiks Hrothareiks Rudericus Rodericus Roderikos Rodrich Hrothireic Hrothareic Rurik HrO_rekr RO_rek RO_rik HrE_rekr Hrothiriks Hrothirikr Rothirika Rodhiriga Rotirika Kirotiritca Redherch Roderico }
-rudolf_male = { Rodolf Rodolfo Rudolf Rudolfu Rodulfu Hrothwulfs Rudolphus Roudolphos Rothwolf Rotzwolf Hrothiwulfaz Hrothiwulf Hrodiwulf Hrothwulf Rothivulva Rodhivulla Rotivuluva Kirotiwulpa Kirotivulpa Rodulfo Rolf Hrolfr HrO_lfr HrO_D_O_lfr }
+rudolf_male = { Rodolf Rodolfo Rodolfino Rudolf Rudolfu Rodulfu Hrothwulfs Rudolphus Roudolphos Rothwolf Rotzwolf Hrothiwulfaz Hrothiwulf Hrodiwulf Hrothwulf Rothivulva Rodhivulla Rotivuluva Kirotiwulpa Kirotivulpa Rodulfo Rolf Hrolfr HrO_lfr HrO_D_O_lfr }
 rolf_male = {  } # moved
-ralph_male = { Radke Radolf Radulf Radulfo Ralf Ralph RE_dwulf Randolf Randolph Raolf Raoul Raduolf Redawulfaz Redavulva Redavulla Redavuluva Eretawulpa Eretavulpa }
 ralph_male = { 
-	Radke Radolf Radulf Radulfo Ralf Ralph RE_dwulf Randolf Randolph Raolf Raoul Rodolf Rodolfo Rodolfino Rodulfu Rudolf Rudolfu Raduolf # Vanilla
+	Radke Radolf Radulf Radulfo Ralf Ralph RE_dwulf Randolf Randolph Raolf Raoul Rodulfu Rudolf Rudolfu Raduolf # Vanilla - Rodolf Rodolfo Rodolfino moved to rudolf
 	Redawulfaz Redavulva Redavulla Redavuluva Eretawulpa Eretavulpa 
 }
 ingemar_male = { Ingemar Ingimar Ingwomeraz Ingomira Inkuwomera Inkuvamera }
@@ -1924,7 +1923,7 @@ maria_female = {
 }
 agnes_female = { 
 	Agne Agnes A_gnes AgnE_s Agnese Agnieszka A_ine Aines AinE_s Annest Auni InEEs InE_s Nest Nesta Uunis # vanilla
-	Aknes jp_Agune jp2_Agune Anes gls_Agnis
+	jp_Agune jp2_Agune Anes gls_Agnis
 }
 alice_female = { 
 	AliC_ AlaI_s Alausia Alice Alicia Alijse Alis Alisce Alisia Alitz Alix Allust Alys Anleta # Vanilla
@@ -2043,14 +2042,14 @@ joshua_male = { Eisow Ic_a IE_sous Isa Jesus Joshua Kossy Yeshua Yiswe Josua jp2
 joseph_male = { Giuseppe Giuseppi Hovsep Iosep Ioseph Joseph Josif Josip Jozef JO_zef JO_zsef Yosef Yosip Yousef Youssef Youssouf YuC_uf Yusuf Zuseppe jp2_Josefu Yossef }
 laurence_male = { 
 	Lars LaurE_nC_ Laurence Laurentios Laurentiu Laurentu Laurentz Lauri LloriA_n Lorens Lorenz Lorenzo LourenC_o Lourenzo Lurenzu Wawrzyniec Lurainz # Vanilla
-	LO_rentz jp2_Raurenciu
+	jp2_Raurenciu
 }
 kevin_male = { CO_emA_n gls_Kevin }
 leonard_male = { Lunardo Lundardo LE_onard Leonardo Leonardu }
 luke_male = { Luke Lukose Luki Lucas L_ukasz jp_Ruka jp2_Ruca Louk Luca vnt_luks vtcjap_Rukusu vnven_Loze hanvt_Liusi vnteme_Luce vnteng_Lewch yslvvnt_luko czcvnt_luk polvnt_luk rusvnt_luk vngael_luch vnpict_lug vnwlsh_llug vnbrit_lucos vnrmnsh_loug vnafric_luci vnocc_lus vnfrenc_leuis vnspa_luis vnport_luis vnpan_loke vnrom_lu vensic_luci vngoth_luks vnger_luk vnsax_luk vnfrys_luk vndtch_lok mngvnt_lugu trkvnt_lukus slvvnt_luku apbrmvnt_lukasa sogvnt_luk prsvnt_luk arbvnt_lukus aravnt_luks cptvnt_louks grgvnt_luksi armvnt_luks grkvnt_loux nubvnt_luks ethvnt_lukas vnswed_Luk vndan_Luk vnnorw_Lug vnisl_Luh vnnrs_Luk vntpg_Lukaz vnsard_Lutsi vndal_Loce vnita_Loce vncslp_Loge tbtvnt_lukasa Lles Lucio Leci Loukjos Lukios Lu }
 magnus_male = { 
 	Magnus Megistos Magne MagnU_s Magnasch # Vanilla
-	Magno Maknus jp2_Magunu 
+	Magno jp2_Magunu 
 }
 matthew_male = { MaC_ko Maciej Mads Maffeo Mahuis Matej Mateu Mateusz Matfei Math Matheo Mattanyahu Matias Matija Matiya MatouS_ Mats Matta Matthew Mathias Mathieu Maththias Matteo Matteu Matthaios Matthias Matti Mattia Mattithyahu Mattityahu MA_tyA_s Mathiu jp2_Mataiu Mathow }
 Marcantonioven_male = { Marcantonio Marco_Antonio }

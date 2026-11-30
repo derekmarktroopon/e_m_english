@@ -29,7 +29,7 @@ look_for_egyptian_tomb_decision = {
     	        	this = root.capital_county
     	        	count >= 1
     	        }	
-    	    	culture = culture:coptic_culture
+    	    	culture = culture:remenkimi
     	    	culture = culture:egyptian
     	    }    
     	    OR = {

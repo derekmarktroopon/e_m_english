@@ -35,9 +35,9 @@ building_medium_kemetic_pyramid = {
 	}
 
 	county_modifier = {
-		tax_mult = 0.2
-		development_growth_factor = 0.2
-		development_growth = 0.1
+		generic_tax_mult = 0.2
+		prosperity_growth_factor = 0.2
+		prosperity_growth = 0.1
 	}   
 
 	ai_value = {
@@ -89,9 +89,9 @@ building_large_kemetic_pyramid = {
         monthly_prestige = 2
 	}
 	county_modifier = {
-		tax_mult = 0.2
-		development_growth_factor = 0.4
-		development_growth = 0.2
+		generic_tax_mult = 0.2
+		prosperity_growth_factor = 0.4
+		prosperity_growth = 0.2
 	}
 	ai_value = {
 		base = 20

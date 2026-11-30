@@ -1281,7 +1281,7 @@ proto_germanic_divergence_events.9 = {
 							has_name_list = name_list_gothic
 						}
 					}
-					trigger_event = eme_culture_divergence_notification.30
+					trigger_event = eme_culture_divergence_notification.31
 				}
 				else_if = {
 					limit = {

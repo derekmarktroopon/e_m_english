@@ -535,13 +535,13 @@ etruscan_pagan = {
 		
 		PantheonTerm = religion_the_gods
 		PantheonTermHasHave = pantheon_term_have
-		GoodGodNames = { Tiana_god Tages_god Vegoia_god Menrva_god Uni_god Charun }
+		GoodGodNames = { Tiana_god Tages_god Vegoia_god Menrva_god Uni_god Charun_god }
 		DevilName = camunic_devil_name
 		DevilNamePossessive = camunic_devil_name_possessive
 		DevilSheHe = CHARACTER_SHEHE_HE
 		DevilHerHis = CHARACTER_HERHIS_HIS
 		DevilHerselfHimself = CHARACTER_HIMSELF
-		EvilGodNames = { Aita }
+		EvilGodNames = { Aita_god }
 		HouseOfWorship = camunic_house_of_worship
 		HouseOfWorship2 = camunic_house_of_worship
 		HouseOfWorship3 = camunic_house_of_worship

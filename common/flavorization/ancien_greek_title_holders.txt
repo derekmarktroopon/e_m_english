@@ -1,0 +1,236 @@
+﻿
+count_ancient_greek = {
+	type = character
+	special = holder
+	tier = county
+	priority = 30
+	name_lists = { name_list_ancient_greek }
+	governments = { feudal_government republic_government }
+}
+
+count_female_ancient_greek = {
+	type = character
+	gender = female	
+	special = holder
+	tier = county
+	priority = 30
+	name_lists = { name_list_ancient_greek  }
+	governments = { feudal_government republic_government }
+}
+
+
+duke_ancient_greek = {
+	type = character
+	special = holder
+	tier = duchy
+	priority = 30
+	name_lists = { name_list_ancient_greek }
+	governments = { feudal_government republic_government }
+}
+
+duke_female_ancient_greek = {
+	type = character
+	gender = female	
+	special = holder
+	tier = duchy
+	priority = 30
+	name_lists = { name_list_ancient_greek  }
+	governments = { feudal_government republic_government }
+}
+
+king_ancient_greek = {
+	type = character
+	gender = male	
+	special = holder
+	tier = kingdom
+	priority = 67
+	flavourization_rules = { 
+		only_independent = yes
+	}
+	name_lists = { name_list_ancient_greek  }
+	governments = { feudal_government republic_government }
+}
+
+king_female_ancient_greek = {
+	type = character
+	gender = female
+	special = holder
+	tier = kingdom
+	priority = 67
+	flavourization_rules = { 
+		only_independent = yes
+	}
+	name_lists = { name_list_ancient_greek  }
+	governments = { feudal_government republic_government }
+}
+
+king_ancient_greek_subject = {
+	type = character
+	gender = male	
+	special = holder
+	tier = kingdom
+	priority = 40
+	name_lists = { name_list_ancient_greek  }
+	governments = { feudal_government republic_government }
+}
+
+king_female_ancient_greek_subject = {
+	type = character
+	gender = female
+	special = holder
+	tier = kingdom
+	priority = 40
+	name_lists = { name_list_ancient_greek  }
+	governments = { feudal_government republic_government }
+} 
+
+emperor_ancient_greek = {
+	type = character
+	gender = male	
+	special = holder
+	tier = empire
+	priority = 67
+	name_lists = { name_list_ancient_greek  }
+	governments = { feudal_government republic_government }
+}
+
+emperor_female_ancient_greek = {
+	type = character
+	gender = female
+	special = holder
+	tier = empire
+	priority = 67
+	name_lists = { name_list_ancient_greek  }
+	governments = { feudal_government republic_government }
+}
+
+
+count_mycenaean = {
+	type = character
+	special = holder
+	tier = county
+	priority = 30
+	name_lists = { name_list_mycenaean }
+	governments = { feudal_government republic_government }
+}
+
+count_female_mycenaean = {
+	type = character
+	gender = female	
+	special = holder
+	tier = county
+	priority = 30
+	name_lists = { name_list_mycenaean  }
+	governments = { feudal_government republic_government }
+}
+
+
+duke_mycenaean = {
+	type = character
+	special = holder
+	tier = duchy
+	priority = 30
+	flavourization_rules = { 
+		only_independent = yes
+	}
+	name_lists = { name_list_mycenaean }
+	governments = { feudal_government republic_government }
+}
+
+duke_female_mycenaean = {
+	type = character
+	gender = female	
+	special = holder
+	tier = duchy
+	priority = 30
+	flavourization_rules = { 
+		only_independent = yes
+	}
+	name_lists = { name_list_mycenaean  }
+	governments = { feudal_government republic_government }
+}
+
+duke_mycenaean_subject = {
+	type = character
+	special = holder
+	tier = duchy
+	priority = 20
+	name_lists = { name_list_mycenaean }
+	governments = { feudal_government republic_government }
+}
+
+duke_female_mycenaean_subject = {
+	type = character
+	gender = female	
+	special = holder
+	tier = duchy
+	priority = 20
+	name_lists = { name_list_mycenaean  }
+	governments = { feudal_government republic_government }
+}
+
+king_mycenaean = {
+	type = character
+	gender = male	
+	special = holder
+	tier = kingdom
+	priority = 67
+	flavourization_rules = { 
+		only_independent = yes
+	}
+	name_lists = { name_list_mycenaean  }
+	governments = { feudal_government republic_government }
+}
+
+king_female_mycenaean = {
+	type = character
+	gender = female
+	special = holder
+	tier = kingdom
+	priority = 67
+	flavourization_rules = { 
+		only_independent = yes
+	}
+	name_lists = { name_list_mycenaean  }
+	governments = { feudal_government republic_government }
+}
+
+king_mycenaean_subject = {
+	type = character
+	gender = male	
+	special = holder
+	tier = kingdom
+	priority = 40
+	name_lists = { name_list_mycenaean  }
+	governments = { feudal_government republic_government }
+}
+
+king_female_mycenaean_subject = {
+	type = character
+	gender = female
+	special = holder
+	tier = kingdom
+	priority = 40
+	name_lists = { name_list_mycenaean  }
+	governments = { feudal_government republic_government }
+}
+
+emperor_mycenaean = {
+	type = character
+	gender = male	
+	special = holder
+	tier = empire
+	priority = 67
+	name_lists = { name_list_mycenaean  }
+	governments = { feudal_government republic_government }
+}
+
+emperor_female_mycenaean = {
+	type = character
+	gender = female
+	special = holder
+	tier = empire
+	priority = 67
+	name_lists = { name_list_mycenaean  }
+	governments = { feudal_government republic_government }
+}
